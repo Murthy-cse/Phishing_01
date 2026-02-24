@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+
+# Project
+*.pkl
+data/security_events.db
+ml_models/*.pkl
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
